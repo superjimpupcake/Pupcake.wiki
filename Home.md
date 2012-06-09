@@ -1,1 +1,1 @@
-# Welcome to Pupcake PHP Microframework's Wiki
+Welcome to Pupcake PHP Microframework's Wiki
