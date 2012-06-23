@@ -22,7 +22,8 @@ $app->get("article/*path", function($req, $res){
     );
     $path = $req->params("path");
     if(isset($map[$path])){
-        $res->send($res->toRoute("get", "node/:id", array('id' => $map[$path]))); //we execute route node/:id with necessary parameters
+        //we execute route node/:id with necessary parameters
+        $res->send($res->toRoute("get", "node/:id", array('id' => $map[$path]))); 
     }
 });
 
