@@ -25,7 +25,7 @@ $app->on("node.edit.form.create", function($event){
     };
 
     return $event->register(
-        $title
+        $title, $summary, $logo, $body
     )->start();
 });
 
