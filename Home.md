@@ -1,1 +1,0 @@
-Welcome to Pupcake. A minimum but highly extensible and powerful PHP Microframework for PHP 5.3+.
