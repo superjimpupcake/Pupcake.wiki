@@ -25,7 +25,7 @@ $app->get("*path", function($req, $res, $next){
     if(isset($map[$path])){
         $res->send($res->toRoute("get", "node/:id", array('id' => $map[$path]))); //we forward the request to node
     }
-    else{
+    else if($req->arg(0) == 'node'){
         $next();
     }
 });
