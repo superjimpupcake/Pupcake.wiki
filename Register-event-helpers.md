@@ -1,4 +1,4 @@
-#### Pupcake event helpers are, in essence, a callback function to join the process of handling an event.
+#### Pupcake event helpers are, in essence, callback functions to join the process of handling an event.
 
 One usage of event helpers is to create form fields, see the example below:
 
