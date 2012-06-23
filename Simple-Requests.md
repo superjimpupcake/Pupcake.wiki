@@ -1,0 +1,1 @@
+# Pupcake supports different types of HTTP requests.
