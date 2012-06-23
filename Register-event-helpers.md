@@ -25,23 +25,13 @@ $app->on("node.edit.form.create", function($event){
     };
 
     return $event->register(
-        $title, $logo, $summary, $body
+        $title
     )->start();
 });
 
 $app->get("node/:id/edit", function($req, $res) use ($app) {
     $fields = $app->trigger("node.edit.form.create"); //the node edit form creation
-    $result = array();
-    foreach($fields as $k => $field){
-        if(!is_numeric($k)){
-            $result[] = $fields;
-            break;
-        }
-        else{
-            $result[] = $field;
-        }
-    }
-    $res->send(json_encode($result));
+    $res->send(json_encode($fields));
 });
 
 $app->run();
