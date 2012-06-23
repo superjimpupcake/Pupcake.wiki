@@ -1,6 +1,6 @@
 #### Pupcake allows using the $next function to catch the next matching route
 
-In the example below, if a request node/[id], it is not in the map, we hand it to the next matching route.
+In the example below, if a request is node/[id], it is not in the map, we hand it to the next matching route.
 
 ```php
 <?php
