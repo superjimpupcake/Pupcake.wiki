@@ -1,1 +1,0 @@
-Pupcake is a microframework for PHP 5.3+ but with the roadmap of becoming a full-fledged framework through a plug-in system.
