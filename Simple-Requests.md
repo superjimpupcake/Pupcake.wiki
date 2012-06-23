@@ -1,4 +1,4 @@
-#### Pupcake supports different types of HTTP requests.
+#### Pupcake supports different types of HTTP requests. It can also map multiple request methods for one route
 
 ```php
 <?php
